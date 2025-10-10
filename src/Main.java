@@ -1,5 +1,6 @@
 import java.util.Arrays;
 
+//Комментарий для ветки Examination
 public class Main{
     public static void main(String[] args) {
         changeMassive(new int[] {1,0,1,1,0,0,0,0,0,1});
